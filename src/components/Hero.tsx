@@ -1,0 +1,204 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import Image from "next/image";
+import styles from "./Hero.module.css";
+
+export default function Hero() {
+  const canvasRef = useRef<HTMLCanvasElement | null>(null);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    let animationId: number;
+    let width = (canvas.width = window.innerWidth);
+    let height = (canvas.height = window.innerHeight);
+
+    // Handle resize
+    const handleResize = () => {
+      if (!canvas) return;
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    };
+    window.addEventListener("resize", handleResize);
+
+    // Particle class for floating light
+    class Particle {
+      x: number;
+      y: number;
+      size: number;
+      speedY: number;
+      speedX: number;
+      opacity: number;
+
+      constructor() {
+        this.x = Math.random() * width;
+        this.y = Math.random() * height;
+        this.size = Math.random() * 6 + 2;
+        this.speedY = -(Math.random() * 0.4 + 0.1); // Slowly float upwards
+        this.speedX = (Math.random() * 0.4 - 0.2);
+        this.opacity = Math.random() * 0.4 + 0.1;
+      }
+
+      update() {
+        this.y += this.speedY;
+        this.x += this.speedX;
+
+        // Reset if out of screen
+        if (this.y < 0) {
+          this.y = height;
+          this.x = Math.random() * width;
+        }
+        if (this.x < 0 || this.x > width) {
+          this.x = Math.random() * width;
+        }
+      }
+
+      draw() {
+        if (!ctx) return;
+        ctx.fillStyle = `rgba(139, 92, 246, ${this.opacity})`;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    const particles: Particle[] = Array.from({ length: 40 }, () => new Particle());
+
+    // Main animation loop
+    const animate = () => {
+      ctx.clearRect(0, 0, width, height);
+
+      // Draw subtle TV layout grids (fine grey/purple lines)
+      ctx.strokeStyle = "rgba(139, 92, 246, 0.03)";
+      ctx.lineWidth = 1;
+      
+      // Vertical grid lines
+      for (let x = 0; x < width; x += 80) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, height);
+        ctx.stroke();
+      }
+      
+      // Horizontal grid lines
+      for (let y = 0; y < height; y += 80) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(width, y);
+        ctx.stroke();
+      }
+
+      // Draw aspect ratio grid guide lines in center (representing TV screen placement)
+      ctx.strokeStyle = "rgba(139, 92, 246, 0.08)";
+      ctx.strokeRect(width / 2 - 250, height / 2 - 140, 500, 280);
+      
+      // Drawing small corner ticks for the TV box
+      const cx = width / 2;
+      const cy = height / 2;
+      ctx.strokeStyle = "rgba(139, 92, 246, 0.2)";
+      ctx.lineWidth = 2;
+      
+      // Top Left Corner
+      ctx.beginPath();
+      ctx.moveTo(cx - 260, cy - 130);
+      ctx.lineTo(cx - 260, cy - 150);
+      ctx.lineTo(cx - 240, cy - 150);
+      ctx.stroke();
+
+      // Top Right Corner
+      ctx.beginPath();
+      ctx.moveTo(cx + 260, cy - 130);
+      ctx.lineTo(cx + 260, cy - 150);
+      ctx.lineTo(cx + 240, cy - 150);
+      ctx.stroke();
+
+      // Bottom Left Corner
+      ctx.beginPath();
+      ctx.moveTo(cx - 260, cy + 130);
+      ctx.lineTo(cx - 260, cy + 150);
+      ctx.lineTo(cx - 240, cy + 150);
+      ctx.stroke();
+
+      // Bottom Right Corner
+      ctx.beginPath();
+      ctx.moveTo(cx + 260, cy + 130);
+      ctx.lineTo(cx + 260, cy + 150);
+      ctx.lineTo(cx + 240, cy + 150);
+      ctx.stroke();
+
+      // Draw particles
+      particles.forEach((p) => {
+        p.update();
+        p.draw();
+      });
+
+      animationId = requestAnimationFrame(animate);
+    };
+
+    animate();
+
+    return () => {
+      cancelAnimationFrame(animationId);
+      window.removeEventListener("resize", handleResize);
+    };
+  }, []);
+
+  return (
+    <section id="inicio" className={styles.hero}>
+      {/* HTML5 Canvas Background Animation */}
+      <canvas ref={canvasRef} className={styles.canvasBackground} />
+
+      {/* Grid crosshair corner decorations */}
+      <div className={`${styles.crosshair} ${styles.topLeft}`} />
+      <div className={`${styles.crosshair} ${styles.topRight}`} />
+      <div className={`${styles.crosshair} ${styles.bottomLeft}`} />
+      <div className={`${styles.crosshair} ${styles.bottomRight}`} />
+      <div className={styles.tvDecorationOverlay} />
+
+      <div className={`container ${styles.container}`}>
+        
+        {/* Large Purple Logo in Hero */}
+        <div className={styles.logoContainer}>
+          <Image
+            src="/logo-purple-large.png"
+            alt="SoquiPro Purple Logo"
+            width={600}
+            height={428}
+            className={styles.logoImage}
+            priority
+          />
+        </div>
+        
+        <div className={styles.titleContainer}>
+          <h1 className={styles.title}>
+            <span className="gradient-text-purple">Instalación Profesional de Pantallas</span>
+            <br />
+            <span className="gradient-text-dark">&amp; Audio Residencial</span>
+          </h1>
+        </div>
+
+        <p className={styles.subtitle}>
+          Diseño e integración de televisores de gran formato en cualquier superficie. Soportes certificados, alineación láser y cableado 100% invisible para una experiencia visual impecable.
+        </p>
+
+        <div className={styles.hashtag}>
+          #NoHayMargenDeError
+        </div>
+
+        <div className={styles.ctaButtons}>
+          <a href="http://wa.link/fy2urg" target="_blank" rel="noopener noreferrer" className="btn-primary">
+            Comenzar Proyecto
+          </a>
+          <a href="#video-reel" className="btn-secondary">
+            Ver Video Reel
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}

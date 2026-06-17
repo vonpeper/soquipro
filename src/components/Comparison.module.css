@@ -1,0 +1,173 @@
+.comparisonSection {
+  background-color: var(--bg-pure);
+  position: relative;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+.title {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.03em;
+}
+
+.description {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.comparisonWrapper {
+  width: 100%;
+  max-width: 900px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: var(--shadow-premium);
+}
+
+.gridHeader {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1.2fr;
+  border-bottom: 1px solid var(--border-light);
+  background: rgba(139, 92, 246, 0.02);
+  padding: 1.5rem 2rem;
+}
+
+.colTitle {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.proCol {
+  color: var(--purple-dark);
+}
+
+.standardCol {
+  color: var(--secondary);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1.2fr;
+  padding: 1.75rem 2rem;
+  border-bottom: 1px solid var(--border-light);
+  align-items: center;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.featureName {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--primary);
+}
+
+.proCell, .standardCell {
+  font-size: 0.95rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  line-height: 1.5;
+}
+
+.proCell {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.standardCell {
+  color: var(--secondary);
+}
+
+.checkIcon {
+  color: #10b981; /* Emerald green */
+  font-weight: bold;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.crossIcon {
+  color: #ef4444; /* Bright Red */
+  font-weight: bold;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+/* Callout underneath comparison */
+.callout {
+  margin-top: 3.5rem;
+  text-align: center;
+  max-width: 650px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.03) 0%, rgba(0, 0, 0, 0.01) 100%);
+  border: 1px dashed rgba(139, 92, 246, 0.3);
+  border-radius: 16px;
+  padding: 1.75rem 2rem;
+}
+
+.calloutText {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--purple-dark);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .gridHeader {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 1.25rem;
+    text-align: center;
+  }
+
+  .proCol, .standardCol {
+    display: none;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem 1.25rem;
+  }
+
+  .featureName {
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .proCell::before {
+    content: "SoquiPro: ";
+    color: var(--purple-dark);
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+
+  .standardCell::before {
+    content: "Convencional: ";
+    color: var(--secondary);
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+}

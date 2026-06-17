@@ -1,0 +1,207 @@
+.servicesSection {
+  background-color: var(--bg-pure);
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+  z-index: 5;
+}
+
+.title {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.03em;
+}
+
+.description {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Bento Grid System */
+.bentoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 220px;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: var(--max-width);
+  z-index: 5;
+}
+
+.card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 32px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--shadow-premium);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--purple);
+  background: var(--bg-card-hover);
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.06);
+}
+
+/* Grid Spans */
+.span_2x2 {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.span_2x1 {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.span_1x1 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.span_1x2 {
+  grid-column: span 1;
+  grid-row: span 2;
+}
+
+/* Card Content Configurations */
+.mainCardContent {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.mainImageWrapper {
+  position: relative;
+  width: 100%;
+  flex-grow: 1;
+  min-height: 200px;
+}
+
+.image {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card:hover .image {
+  transform: scale(1.03);
+}
+
+.mainText {
+  padding: 2rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.textCardContent {
+  padding: 2rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cardTitle {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cardTitleWithIcon {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.iconWrapper {
+  color: var(--purple-dark);
+  display: flex;
+  align-items: center;
+}
+
+.cardDescription {
+  font-size: 0.95rem;
+  color: var(--secondary);
+  line-height: 1.5;
+}
+
+.cardFooterText {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--purple-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 1rem;
+}
+
+/* Specific SVG decorations inside Bento Cards */
+.svgDecorator {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  opacity: 0.15;
+  pointer-events: none;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.card:hover .svgDecorator {
+  transform: scale(1.08) translate(-5px, -5px);
+  opacity: 0.25;
+}
+
+/* Responsive constraints */
+@media (max-width: 1024px) {
+  .bentoGrid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: auto;
+  }
+
+  .span_2x2, .span_2x1, .span_1x1, .span_1x2 {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+  
+  .mainImageWrapper {
+    height: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .bentoGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .span_2x2, .span_2x1, .span_1x1, .span_1x2 {
+    grid-column: span 1;
+  }
+  
+  .textCardContent, .mainText {
+    padding: 1.5rem;
+  }
+}

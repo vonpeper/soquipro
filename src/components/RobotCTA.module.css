@@ -1,0 +1,133 @@
+.robotSection {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #030303; /* Explicitly dark background for the robot section */
+  overflow: hidden;
+}
+
+.splineContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 120px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  pointer-events: none; /* Let clicks pass to the interactive 3D robot Spline canvas underneath */
+}
+
+.textBlock {
+  text-align: center;
+  color: #ffffff; /* White text for contrast on dark background */
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+  max-width: 750px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  color: #c084fc; /* Light purple */
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.gradientPurple {
+  background: linear-gradient(135deg, #ffffff 30%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.description {
+  font-size: 1.15rem;
+  color: #d1d5db; /* Light gray text for readability on dark background */
+  line-height: 1.6;
+  max-width: 600px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hashtag {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #a78bfa;
+  text-transform: uppercase;
+}
+
+.btnWrapper {
+  pointer-events: auto; /* Enable mouse clicks on the buttons! */
+  margin-top: 1rem;
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+  color: #ffffff;
+  font-family: var(--font-primary);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 1rem 2.25rem;
+  border-radius: 9999px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btnPrimary:hover {
+  transform: scale(1.03) translateY(-2px);
+  box-shadow: 0 15px 40px rgba(139, 92, 246, 0.45);
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.3rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+  }
+  
+  .overlay {
+    padding-top: 80px;
+  }
+}
