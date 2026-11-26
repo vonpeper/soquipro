@@ -204,7 +204,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="es">
+    <html lang="es" className={`${inter.variable} ${outfit.variable}`}>
       <head>
         {/* WhatsApp & Social Media Preview Tags */}
         <meta property="og:title" content="SoquiPro | Instalación de Pantallas y Audio Residencial en Metepec" />
@@ -225,7 +225,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${inter.variable} ${outfit.variable}`}>{children}</body>
+      <body>{children}</body>
     </html>
   );
 }
