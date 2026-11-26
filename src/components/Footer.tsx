@@ -49,7 +49,7 @@ export default function Footer() {
             >
               💬 WhatsApp Directo
             </a>
-            <a href="#contacto" className={styles.link}>Formulario de Contacto</a>
+            <a href="#contacto" className={styles.link}>Cotizar por WhatsApp</a>
             <span className={styles.link} style={{ opacity: 0.7, fontSize: "0.85rem" }}>
               CDMX y Área Metropolitana
             </span>

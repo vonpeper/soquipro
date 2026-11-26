@@ -7,7 +7,6 @@ import Comparison from "@/components/Comparison";
 import VideoReel from "@/components/VideoReel";
 import CTA from "@/components/CTA";
 import FAQ from "@/components/FAQ";
-import RobotCTA from "@/components/RobotCTA";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 
@@ -24,7 +23,6 @@ export default function Home() {
         <VideoReel />
         <CTA />
         <FAQ />
-        <RobotCTA />
       </main>
       <Footer />
       <FloatingWhatsApp />
