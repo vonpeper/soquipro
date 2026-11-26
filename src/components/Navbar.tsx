@@ -49,13 +49,18 @@ export default function Navbar() {
             </a>
           </li>
           <li>
-            <a href="#servicios" className={styles.navLink} onClick={closeMenu}>
-              Servicios
+            <a href="#soportes" className={styles.navLink} onClick={closeMenu}>
+              Soportes
             </a>
           </li>
           <li>
-            <a href="#video-reel" className={styles.navLink} onClick={closeMenu}>
-              Reel
+            <a href="#calculador" className={styles.navLink} onClick={closeMenu}>
+              Calculador
+            </a>
+          </li>
+          <li>
+            <a href="#servicios" className={styles.navLink} onClick={closeMenu}>
+              Servicios
             </a>
           </li>
           <li>
@@ -64,20 +69,25 @@ export default function Navbar() {
             </a>
           </li>
           <li>
-            <a href="#nosotros" className={styles.navLink} onClick={closeMenu}>
-              Nosotros
+            <a href="#faq" className={styles.navLink} onClick={closeMenu}>
+              FAQ
             </a>
           </li>
           <li>
-            <a href="#contacto" className={styles.navLink} onClick={closeMenu}>
-              Contacto
+            <a href="#nosotros" className={styles.navLink} onClick={closeMenu}>
+              Nosotros
             </a>
           </li>
         </ul>
 
         <div className={styles.actions}>
-          <a href="http://wa.link/fy2urg" target="_blank" rel="noopener noreferrer" className={styles.navBtn}>
-            Cotizar
+          <a
+            href="http://wa.link/fy2urg?text=Hola%20SoquiPro%2C%20me%20gustar%C3%ADa%20cotizar%20un%20soporte%20e%20instalaci%C3%B3n."
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.navBtn}
+          >
+            WhatsApp
           </a>
         </div>
 

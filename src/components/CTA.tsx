@@ -30,8 +30,11 @@ export default function CTA() {
   };
 
   const handleWhatsAppRedirect = () => {
-    // Redirect to the designated WhatsApp portal
-    window.open("http://wa.link/fy2urg", "_blank");
+    let text = "Hola SoquiPro, me gustaría cotizar un servicio de instalación o soporte con ustedes.";
+    if (formData.name || formData.message) {
+      text = `Hola SoquiPro, mi nombre es ${formData.name || "un cliente"}.\n• Servicio de interés: ${formData.service}\n• Mensaje: ${formData.message || "Deseo recibir una cotización."}`;
+    }
+    window.open(`http://wa.link/fy2urg?text=${encodeURIComponent(text)}`, "_blank");
   };
 
 

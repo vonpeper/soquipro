@@ -175,15 +175,18 @@ export default function Hero() {
         </div>
         
         <div className={styles.titleContainer}>
+          <span className="badge-purple" style={{ marginBottom: "1rem" }}>
+            Venta de Soportes • Instalación Certificada
+          </span>
           <h1 className={styles.title}>
-            <span className="gradient-text-purple">Instalación Profesional de Pantallas</span>
+            <span className="gradient-text-purple">Instalación y Venta de Soportes para TV</span>
             <br />
-            <span className="gradient-text-dark">&amp; Audio Residencial</span>
+            <span className="gradient-text-dark">&amp; Cableado 100% Oculto</span>
           </h1>
         </div>
 
         <p className={styles.subtitle}>
-          Diseño e integración de televisores de gran formato en cualquier superficie. Soportes certificados, alineación láser y cableado 100% invisible para una experiencia visual impecable.
+          Montaje profesional de pantallas de 32&quot; a más de 100&quot; en tablaroca, concreto, ladrillo o madera. Soportes de uso rudo certificados, nivelación láser milimétrica y audio residencial impecable.
         </p>
 
         <div className={styles.hashtag}>
@@ -191,12 +194,37 @@ export default function Hero() {
         </div>
 
         <div className={styles.ctaButtons}>
-          <a href="http://wa.link/fy2urg" target="_blank" rel="noopener noreferrer" className="btn-primary">
-            Comenzar Proyecto
+          <a
+            href="http://wa.link/fy2urg?text=Hola%20SoquiPro%2C%20quiero%20cotizar%20un%20soporte%20e%20instalaci%C3%B3n%20para%20mi%20pantalla."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary"
+          >
+            Cotizar por WhatsApp
           </a>
-          <a href="#video-reel" className="btn-secondary">
-            Ver Video Reel
+          <a href="#soportes" className="btn-secondary">
+            Ver Catálogo de Soportes
           </a>
+        </div>
+
+        {/* Trust Badges */}
+        <div className={styles.trustPills}>
+          <div className={styles.trustPill}>
+            <span className={styles.trustPillIcon}>★</span>
+            <span>15 Años de Experiencia</span>
+          </div>
+          <div className={styles.trustPill}>
+            <span className={styles.trustPillIcon}>✓</span>
+            <span>Nivelación Láser Milimétrica</span>
+          </div>
+          <div className={styles.trustPill}>
+            <span className={styles.trustPillIcon}>🛡</span>
+            <span>Especialistas en Tablaroca y Concreto</span>
+          </div>
+          <div className={styles.trustPill}>
+            <span className={styles.trustPillIcon}>⚡</span>
+            <span>Cableado 100% Invisible</span>
+          </div>
         </div>
       </div>
     </section>
