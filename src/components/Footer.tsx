@@ -11,7 +11,7 @@ export default function Footer() {
             SOQUIPRO<span className={styles.logoDot}>.</span>
           </div>
           <p className={styles.slogan}>
-            Certeza de un trabajo impecable de principio a fin. Venta e instalación técnica de soportes para pantallas, cableado oculto y audio residencial en CDMX y Área Metropolitana.
+            Certeza de un trabajo impecable de principio a fin. Venta e instalación profesional de soportes para pantallas, cableado 100% oculto y audio residencial en Metepec, Toluca y Estado de México.
           </p>
           <div style={{ marginTop: "1rem", fontWeight: 700, fontSize: "0.9rem", color: "var(--purple-dark)" }}>
             #NoHayMargenDeError
@@ -50,8 +50,8 @@ export default function Footer() {
               💬 WhatsApp Directo
             </a>
             <a href="#contacto" className={styles.link}>Cotizar por WhatsApp</a>
-            <span className={styles.link} style={{ opacity: 0.7, fontSize: "0.85rem" }}>
-              CDMX y Área Metropolitana
+            <span className={styles.link} style={{ opacity: 0.85, fontSize: "0.85rem", color: "var(--purple-dark)", fontWeight: 600 }}>
+              📍 Metepec, Toluca &amp; Edo. Méx.
             </span>
             <span className={styles.link} style={{ opacity: 0.7, fontSize: "0.85rem" }}>
               Lunes a Sábado: 8:00 - 20:00

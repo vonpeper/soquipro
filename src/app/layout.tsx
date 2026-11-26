@@ -23,21 +23,26 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://soquipro.com"),
-  title: "SoquiPro | Venta e Instalación de Soportes para TV y Cableado Oculto",
+  title: "SoquiPro | Instalación de Pantallas y Soportes para TV en Metepec y Toluca • Audio Residencial",
   description:
-    "Venta e instalación profesional de soportes para TV en cualquier muro (concreto y tablaroca). Soportes fijos, inclinables y articulados con cableado 100% oculto, alineación láser y audio residencial. #NoHayMargenDeError",
+    "Especialistas en instalación profesional de pantallas para TV, venta de soportes de uso rudo y diseño de audio residencial en Metepec, Toluca y Estado de México. Muros de tablaroca y concreto, cableado 100% oculto y nivelación láser. #NoHayMargenDeError",
   keywords: [
-    "instalación de soportes para tv",
-    "venta de soportes para tv",
-    "soportes para tv",
-    "soportes articulados para tv",
-    "instalacion de tv tablaroca",
-    "cableado oculto tv",
-    "montaje de television en pared",
-    "soportes para tv 65 75 85",
-    "instalacion de pantallas cdmx",
+    "instalacion de pantallas metepec",
+    "instalacion de soportes para tv metepec",
+    "soportes para tv metepec",
+    "soportes para tv toluca",
+    "audio residencial metepec",
+    "audio residencial toluca",
+    "venta de soportes para tv metepec",
+    "venta de soportes para tv toluca",
+    "instalador de pantallas metepec",
+    "instalacion de pantallas en tablaroca metepec",
+    "cableado oculto tv metepec",
+    "montaje de television en pared toluca",
+    "soportes articulados uso rudo",
+    "barras de sonido y teatro en casa metepec",
+    "calibracion de audio y pantallas estado de mexico",
     "SoquiPro",
-    "audio residencial",
     "Bernardo Carrasco",
     "Diego de la Sota",
     "NoHayMargenDeError"
@@ -49,9 +54,9 @@ export const metadata: Metadata = {
     canonical: "https://soquipro.com",
   },
   openGraph: {
-    title: "SoquiPro | Venta e Instalación de Soportes para TV y Cableado Oculto",
+    title: "SoquiPro | Instalación Profesional de Pantallas y Audio Residencial en Metepec",
     description:
-      "Venta e instalación profesional de soportes para TV de cualquier tamaño y muro. Soportes articulados, fijos y para tablaroca con cableado 100% oculto. #NoHayMargenDeError",
+      "Venta de soportes para TV de uso rudo, instalación certificada en tablaroca o concreto con cableado 100% oculto y audio residencial en Metepec, Toluca y Estado de México. #NoHayMargenDeError",
     url: "https://soquipro.com",
     siteName: "SoquiPro",
     locale: "es_MX",
@@ -62,15 +67,15 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Logo Oficial SoquiPro - Venta e Instalación de Soportes para TV",
+        alt: "Logo Oficial SoquiPro - Instalación de Pantallas y Audio Residencial en Metepec",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SoquiPro | Venta e Instalación de Soportes para TV",
+    title: "SoquiPro | Instalación de Pantallas y Audio Residencial en Metepec",
     description:
-      "Soportes para TV de uso rudo e instalación garantizada en tablaroca y concreto con cableado oculto. #NoHayMargenDeError",
+      "Soportes para TV de uso rudo e instalación garantizada en tablaroca y concreto con cableado oculto en Metepec y Toluca. #NoHayMargenDeError",
     images: ["https://soquipro.com/og-logo.png"],
   },
   robots: {
@@ -91,7 +96,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // Schema.org JSON-LD structured data for Google Rich Results
+  // Schema.org JSON-LD structured data for Google Local Business & Rich Results
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -103,17 +108,31 @@ export default function RootLayout({
         logo: "https://soquipro.com/og-logo.png",
         image: "https://soquipro.com/og-logo.png",
         description:
-          "Especialistas en venta e instalación técnica de soportes para pantallas de televisión, cableado oculto en muros de tablaroca y concreto, y diseño de audio ambiental residencial.",
+          "Especialistas en venta e instalación profesional de soportes para pantallas de televisión, cableado 100% oculto en muros de tablaroca y concreto, y diseño de audio ambiental y residencial en Metepec, Toluca y Estado de México.",
         priceRange: "$$",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Metepec",
+          addressRegion: "Estado de México",
+          addressCountry: "MX",
+          postalCode: "52140"
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 19.2564,
+          longitude: -99.6048
+        },
         areaServed: [
-          {
-            "@type": "City",
-            name: "Ciudad de México",
-          },
-          {
-            "@type": "State",
-            name: "Área Metropolitana",
-          },
+          { "@type": "City", name: "Metepec" },
+          { "@type": "City", name: "Toluca" },
+          { "@type": "City", name: "Lerma" },
+          { "@type": "City", name: "San Mateo Atenco" },
+          { "@type": "City", name: "Calimaya" },
+          { "@type": "City", name: "Zinacantepec" },
+          { "@type": "City", name: "Huixquilucan" },
+          { "@type": "City", name: "Santa Fe" },
+          { "@type": "State", name: "Estado de México" },
+          { "@type": "City", name: "Ciudad de México" }
         ],
         founder: [
           {
@@ -129,33 +148,33 @@ export default function RootLayout({
         ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: "Soportes para TV e Instalación",
+          name: "Servicios de Instalación de Pantallas y Audio Residencial",
           itemListElement: [
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Instalación de Soportes para TV con Cableado Oculto",
+                name: "Instalación Profesional de Pantallas y Soportes para TV en Metepec",
                 description:
-                  "Montaje profesional de pantallas en tablaroca y concreto con alineación láser y ocultamiento total de cables.",
+                  "Montaje técnico de televisores OLED, QLED y LED en tablaroca y concreto con alineación láser milimétrica y ocultamiento total de cables.",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Product",
-                name: "Soporte Articulado de Brazo Doble Heavy-Duty",
+                name: "Venta de Soportes para TV de Grado Industrial",
                 description:
-                  "Soporte de acero laminado para pantallas de 50 a 100 pulgadas, giro de 180 grados y carga hasta 100 kg.",
+                  "Soportes de brazo doble articulado, fijos ultra-slim e inclinables antirreflejo para pantallas de 32 a más de 100 pulgadas.",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
-                "@type": "Product",
-                name: "Soporte Fijo Ultra-Slim",
+                "@type": "Service",
+                name: "Diseño e Instalación de Audio Residencial y Comercial",
                 description:
-                  "Soporte minimalista pegado a 2.2 cm del muro para efecto cuadro.",
+                  "Instalación de barras de sonido, sistemas multizona en plafón y calibración acústica para casas y terrazas en Metepec y Toluca.",
               },
             },
           ],

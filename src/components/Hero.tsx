@@ -176,17 +176,17 @@ export default function Hero() {
         
         <div className={styles.titleContainer}>
           <span className="badge-purple" style={{ marginBottom: "1rem" }}>
-            Venta de Soportes • Instalación Certificada
+            📍 Metepec &amp; Toluca • Instalación Certificada • Audio Residencial
           </span>
           <h1 className={styles.title}>
-            <span className="gradient-text-purple">Instalación y Venta de Soportes para TV</span>
+            <span className="gradient-text-purple">Instalación Profesional de Pantallas y Soportes para TV</span>
             <br />
-            <span className="gradient-text-dark">&amp; Cableado 100% Oculto</span>
+            <span className="gradient-text-dark">en Metepec &amp; Audio Residencial</span>
           </h1>
         </div>
 
         <p className={styles.subtitle}>
-          Montaje profesional de pantallas de 32&quot; a más de 100&quot; en tablaroca, concreto, ladrillo o madera. Soportes de uso rudo certificados, nivelación láser milimétrica y audio residencial impecable.
+          Montaje especializado de pantallas de 32&quot; a más de 100&quot; en tablaroca, concreto, ladrillo o madera en Metepec, Toluca y Estado de México. Venta de soportes de uso rudo certificados, nivelación láser milimétrica, cableado 100% oculto y diseño de audio residencial acústico.
         </p>
 
         <div className={styles.hashtag}>
@@ -195,7 +195,7 @@ export default function Hero() {
 
         <div className={styles.ctaButtons}>
           <a
-            href="http://wa.link/fy2urg?text=Hola%20SoquiPro%2C%20quiero%20cotizar%20un%20soporte%20e%20instalaci%C3%B3n%20para%20mi%20pantalla."
+            href="http://wa.link/fy2urg?text=Hola%20SoquiPro%2C%20quiero%20cotizar%20un%20soporte%20e%20instalaci%C3%B3n%20en%20Metepec%20o%20Toluca."
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
@@ -210,8 +210,8 @@ export default function Hero() {
         {/* Trust Badges */}
         <div className={styles.trustPills}>
           <div className={styles.trustPill}>
-            <span className={styles.trustPillIcon}>★</span>
-            <span>15 Años de Experiencia</span>
+            <span className={styles.trustPillIcon}>📍</span>
+            <span>Metepec, Toluca &amp; Valle de Toluca</span>
           </div>
           <div className={styles.trustPill}>
             <span className={styles.trustPillIcon}>✓</span>
@@ -219,11 +219,15 @@ export default function Hero() {
           </div>
           <div className={styles.trustPill}>
             <span className={styles.trustPillIcon}>🛡</span>
-            <span>Especialistas en Tablaroca y Concreto</span>
+            <span>Especialistas en Tablaroca y Yeso</span>
           </div>
           <div className={styles.trustPill}>
             <span className={styles.trustPillIcon}>⚡</span>
-            <span>Cableado 100% Invisible</span>
+            <span>Cableado 100% Oculto</span>
+          </div>
+          <div className={styles.trustPill}>
+            <span className={styles.trustPillIcon}>🔊</span>
+            <span>Audio Residencial &amp; Barras de Sonido</span>
           </div>
         </div>
       </div>

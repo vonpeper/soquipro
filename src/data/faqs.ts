@@ -25,7 +25,15 @@ export const faqsData: FAQItem[] = [
     answer: "Ofrecemos garantía total de fijación y mano de obra. Nuestro compromiso es #NoHayMargenDeError: tu pantalla queda firmemente anclada, nivelada y sin holguras. Si requieres algún ajuste posterior, nuestro equipo te atiende de inmediato."
   },
   {
-    question: "¿En qué zonas brindan el servicio de instalación y venta?",
-    answer: "Brindamos cobertura completa en la Ciudad de México y Área Metropolitana (Polanco, Bosques de las Lomas, Santa Fe, Interlomas, San Ángel, Pedregal, Del Valle, Condesa, Roma, Satélite, Zona Esmeralda, entre otras). Atendemos tanto hogares como oficinas, corporativos, comercios y terrazas."
+    question: "¿En qué zonas brindan el servicio de instalación de pantallas y audio?",
+    answer: "Nuestra base de operaciones está en Metepec, Estado de México. Brindamos cobertura prioritaria en todo el Valle de Toluca (Metepec, Toluca, Calimaya, San Carlos, La Asunción, Lerma, San Mateo Atenco, Zinacantepec) así como en la zona poniente de la CDMX (Santa Fe, Interlomas, Bosques de las Lomas y Huixquilucan). Atendemos residencias particulares, oficinas y comercios."
+  },
+  {
+    question: "¿Qué incluye el servicio de Audio Residencial y Calibración en Metepec?",
+    answer: "Diseñamos e instalamos soluciones de audio estéreo y envolvente para salas de TV, recámaras y terrazas. Integramos barras de sonido (Sonos, Bose, JBL, Samsung) debajo de la pantalla con soportes dedicados sin cables visibles, además de altavoces empotrados en plafón y calibración acústica profesional para que el sonido sea nítido y envolvente."
+  },
+  {
+    question: "¿Cómo garantizan la seguridad en muros de tablaroca de fraccionamientos en Metepec?",
+    answer: "La mayoría de las casas y departamentos modernos en Metepec utilizan tablaroca en muros divisorios. Para evitar desprendimientos, utilizamos detectores magnéticos de precisión que localizan la perfilería de acero estructural (montantes) y utilizamos taquetes mecánicos de expansión industrial tipo Toggle Bolt capaces de soportar más de 80 kg por anclaje. El soporte queda anclado a la estructura metálica, no solo al yeso."
   }
 ];

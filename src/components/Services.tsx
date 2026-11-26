@@ -19,10 +19,10 @@ export default function Services() {
         }} />
 
         <div className={styles.header}>
-          <span className="badge-purple">Nuestra Especialidad</span>
-          <h2 className={styles.title}>Instalación de Pantallas y Audio</h2>
+          <span className="badge-purple">Servicios Profesionales en Metepec &amp; Toluca</span>
+          <h2 className={styles.title}>Instalación de Pantallas y Audio Residencial</h2>
           <p className={styles.description}>
-            Nos enfocamos en integrar tecnología visual y acústica en tus muros de manera limpia, segura y con acabados impecables.
+            Integramos tecnología visual y acústica de alta gama en residencias, departamentos y comercios de Metepec y el Estado de México. Máxima seguridad estructural y acabados impecables sin cables visibles.
           </p>
         </div>
 
@@ -144,14 +144,14 @@ export default function Services() {
                       <line x1="12" y1="19" x2="12" y2="22" />
                     </svg>
                   </span>
-                  Audio Residencial
+                  Audio Residencial &amp; Acústica
                 </div>
                 <p className={styles.cardDescription}>
-                  Diseño e instalación de sistemas de audio ambiental y comercial multizona. Integra barras de sonido o altavoces empotrados en plafones.
+                  Diseño e instalación de sistemas de audio ambiental y residencial multizona en Metepec y Toluca. Integramos barras de sonido (Sonos, Bose, JBL) bajo la pantalla y altavoces empotrados en plafón para salas y terrazas.
                 </p>
               </div>
               
-              <span className={styles.cardFooterText}>Sonido Acústico Pro</span>
+              <span className={styles.cardFooterText}>Sonido de Alta Fidelidad</span>
               
               {/* SVG Sound waves decorator */}
               <svg className={styles.svgDecorator} width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">

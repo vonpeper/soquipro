@@ -24,9 +24,9 @@ export default function CTA() {
       message += `\n• Mi nombre: ${name.trim()}`;
     }
     if (details.trim()) {
-      message += `\n• Detalles: ${details.trim()}`;
+      message += `\n• Detalles / Ubicación: ${details.trim()}`;
     }
-    message += `\n\n¿Tienen disponibilidad para asesorarme y agendar?`;
+    message += `\n\n¿Tienen disponibilidad para asesorarme y agendar en Metepec, Toluca o alrededores?`;
 
     const encoded = encodeURIComponent(message);
     window.open(`http://wa.link/fy2urg?text=${encoded}`, "_blank");
@@ -77,7 +77,7 @@ export default function CTA() {
             <span className={styles.hubBadge}>Atención Inmediata</span>
             <h3 className={styles.formTitle}>Cotiza tu Instalación en Segundos</h3>
             <p className={styles.formSubtitle}>
-              Sin formularios lentos ni correos con esperas. Selecciona tu servicio y chatea directamente con nuestros técnicos por WhatsApp.
+              Atención directa en Metepec, Toluca y Valle de Toluca. Selecciona tu servicio y chatea directamente con nuestros técnicos por WhatsApp.
             </p>
           </div>
 
@@ -116,12 +116,12 @@ export default function CTA() {
 
           <div className={styles.inputGroup}>
             <label className={styles.inputLabel} htmlFor="cta-details">
-              3. Medida de TV o tipo de muro (opcional)
+              3. Medida de TV, tipo de muro o ubicación (opcional)
             </label>
             <input
               id="cta-details"
               type="text"
-              placeholder="Ej. TV de 65 pulgadas en muro de tablaroca"
+              placeholder="Ej. TV de 65 pulgadas en Metepec (Tablaroca / Concreto)"
               value={details}
               onChange={(e) => setDetails(e.target.value)}
               className={styles.textInput}
