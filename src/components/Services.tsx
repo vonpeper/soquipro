@@ -76,7 +76,7 @@ export default function Services() {
                 </p>
               </div>
               
-              <span className={styles.cardFooterText}>Estética 100% Limpia</span>
+              <span className={styles.cardFooterText}>Estética Impecable</span>
               
               {/* SVG Hiding cable decorator */}
               <svg className={styles.svgDecorator} width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">

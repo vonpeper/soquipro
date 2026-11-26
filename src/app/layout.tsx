@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://soquipro.com"),
   title: "SoquiPro | Instalación de Pantallas y Soportes para TV en Metepec y Toluca • Audio Residencial",
   description:
-    "Especialistas en instalación profesional de pantallas para TV, venta de soportes de uso rudo y diseño de audio residencial en Metepec, Toluca y Estado de México. Muros de tablaroca y concreto, cableado 100% oculto y nivelación láser. #NoHayMargenDeError",
+    "Especialistas en instalación profesional de pantallas para TV, venta de soportes de uso rudo y diseño de audio residencial en Metepec, Toluca y Estado de México. Muros de tablaroca y concreto, alineación láser y fijación estructural garantizada. #NoHayMargenDeError",
   keywords: [
     "instalacion de pantallas metepec",
     "instalacion de soportes para tv metepec",
@@ -37,7 +37,6 @@ export const metadata: Metadata = {
     "venta de soportes para tv toluca",
     "instalador de pantallas metepec",
     "instalacion de pantallas en tablaroca metepec",
-    "cableado oculto tv metepec",
     "montaje de television en pared toluca",
     "soportes articulados uso rudo",
     "barras de sonido y teatro en casa metepec",
@@ -56,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SoquiPro | Instalación Profesional de Pantallas y Audio Residencial en Metepec",
     description:
-      "Venta de soportes para TV de uso rudo, instalación certificada en tablaroca o concreto con cableado 100% oculto y audio residencial en Metepec, Toluca y Estado de México. #NoHayMargenDeError",
+      "Venta de soportes para TV de uso rudo, instalación certificada en tablaroca o concreto y audio residencial en Metepec, Toluca y Estado de México. #NoHayMargenDeError",
     url: "https://soquipro.com",
     siteName: "SoquiPro",
     locale: "es_MX",
@@ -75,7 +74,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SoquiPro | Instalación de Pantallas y Audio Residencial en Metepec",
     description:
-      "Soportes para TV de uso rudo e instalación garantizada en tablaroca y concreto con cableado oculto en Metepec y Toluca. #NoHayMargenDeError",
+      "Soportes para TV de uso rudo e instalación garantizada en tablaroca y concreto en Metepec y Toluca. #NoHayMargenDeError",
     images: ["https://soquipro.com/og-logo.png"],
   },
   robots: {
@@ -108,7 +107,7 @@ export default function RootLayout({
         logo: "https://soquipro.com/og-logo.png",
         image: "https://soquipro.com/og-logo.png",
         description:
-          "Especialistas en venta e instalación profesional de soportes para pantallas de televisión, cableado 100% oculto en muros de tablaroca y concreto, y diseño de audio ambiental y residencial en Metepec, Toluca y Estado de México.",
+          "Especialistas en venta e instalación profesional de soportes para pantallas de televisión en muros de tablaroca y concreto, y diseño de audio ambiental y residencial en Metepec, Toluca y Estado de México.",
         priceRange: "$$",
         address: {
           "@type": "PostalAddress",
@@ -156,7 +155,7 @@ export default function RootLayout({
                 "@type": "Service",
                 name: "Instalación Profesional de Pantallas y Soportes para TV en Metepec",
                 description:
-                  "Montaje técnico de televisores OLED, QLED y LED en tablaroca y concreto con alineación láser milimétrica y ocultamiento total de cables.",
+                  "Montaje técnico de televisores OLED, QLED y LED en tablaroca y concreto con alineación láser milimétrica y fijación estructural certificada.",
               },
             },
             {

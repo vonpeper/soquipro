@@ -186,7 +186,7 @@ export default function Hero() {
         </div>
 
         <p className={styles.subtitle}>
-          Montaje especializado de pantallas de 32&quot; a más de 100&quot; en tablaroca, concreto, ladrillo o madera en Metepec, Toluca y Estado de México. Venta de soportes de uso rudo certificados, nivelación láser milimétrica, cableado 100% oculto y diseño de audio residencial acústico.
+          Montaje especializado de pantallas de 32&quot; a más de 100&quot; en tablaroca, concreto, ladrillo o madera en Metepec, Toluca y Estado de México. Venta de soportes de uso rudo certificados, nivelación láser milimétrica y diseño de audio residencial acústico.
         </p>
 
         <div className={styles.hashtag}>
@@ -223,7 +223,7 @@ export default function Hero() {
           </div>
           <div className={styles.trustPill}>
             <span className={styles.trustPillIcon}>⚡</span>
-            <span>Cableado 100% Oculto</span>
+            <span>Fijación Estructural Garantizada</span>
           </div>
           <div className={styles.trustPill}>
             <span className={styles.trustPillIcon}>🔊</span>

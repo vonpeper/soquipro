@@ -11,7 +11,7 @@ export default function Footer() {
             SOQUIPRO<span className={styles.logoDot}>.</span>
           </div>
           <p className={styles.slogan}>
-            Certeza de un trabajo impecable de principio a fin. Venta e instalación profesional de soportes para pantallas, cableado 100% oculto y audio residencial en Metepec, Toluca y Estado de México.
+            Certeza de un trabajo impecable de principio a fin. Venta e instalación profesional de soportes para pantallas y audio residencial en Metepec, Toluca y Estado de México.
           </p>
           <div style={{ marginTop: "1rem", fontWeight: 700, fontSize: "0.9rem", color: "var(--purple-dark)" }}>
             #NoHayMargenDeError
@@ -33,7 +33,7 @@ export default function Footer() {
             <h4 className={styles.groupTitle}>Especialidades</h4>
             <a href="#soportes" className={styles.link}>Soportes Articulados</a>
             <a href="#soportes" className={styles.link}>Instalación en Tablaroca</a>
-            <a href="#servicios" className={styles.link}>Cableado 100% Oculto</a>
+            <a href="#servicios" className={styles.link}>Montaje y Calibración</a>
             <a href="#servicios" className={styles.link}>Audio Residencial</a>
             <a href="#nosotros" className={styles.link}>El Equipo (Bernardo &amp; Diego)</a>
           </div>

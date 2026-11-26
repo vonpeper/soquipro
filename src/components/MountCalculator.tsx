@@ -55,7 +55,7 @@ export default function MountCalculator() {
       'articulado': 'Articulado (Giro total)'
     };
 
-    const message = `Hola SoquiPro, calculé mi instalación en su web:\n• Pantalla: ${sizeLabels[tvSize]}\n• Muro: ${wallLabels[wallType]}\n• Movimiento: ${motionLabels[motionType]}\n• Cableado oculto: ${hiddenCables ? 'Sí, 100% oculto' : 'No necesario'}\n\n¿Tienen disponibilidad y me pueden compartir su cotización?`;
+    const message = `Hola SoquiPro, calculé mi instalación en su web:\n• Pantalla: ${sizeLabels[tvSize]}\n• Muro: ${wallLabels[wallType]}\n• Movimiento: ${motionLabels[motionType]}\n• Ocultamiento de cables: ${hiddenCables ? 'Sí, solicitado' : 'No necesario'}\n\n¿Tienen disponibilidad y me pueden compartir su cotización?`;
 
     const whatsappUrl = `http://wa.link/fy2urg?text=${encodeURIComponent(message)}`;
 
@@ -172,7 +172,7 @@ export default function MountCalculator() {
               onClick={() => setHiddenCables(!hiddenCables)}
             >
               <div className={styles.toggleLabel}>
-                <span className={styles.toggleTitle}>Cableado 100% Oculto</span>
+                <span className={styles.toggleTitle}>Ocultamiento de Cables</span>
                 <span className={styles.toggleSub}>Sin cables de corriente, HDMI ni antenas visibles</span>
               </div>
               <div className={`${styles.switch} ${hiddenCables ? styles.switchActive : ''}`}>

@@ -83,7 +83,7 @@ const soportesData: SoporteItem[] = [
     description: "Solución elegante para cuando las paredes no son una opción. Ideal para restaurantes, terrazas, comercios, gimnasios o salas con ventanales de piso a techo.",
     specs: ["32\" a 75\"", "Hasta 60 kg", "Rotación 360°", "Mástil 70-150 cm"],
     benefits: [
-      "Ruteo de cables 100% interno por el mástil",
+      "Ruteo de cables interno por el mástil",
       "Inclinación ajustable hacia abajo de hasta 25°",
       "Acero electrostático resistente a la intemperie",
       "Fijación en losa o trabe de concreto"

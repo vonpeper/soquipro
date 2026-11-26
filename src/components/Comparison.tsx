@@ -8,7 +8,7 @@ const comparisonRows = [
   },
   {
     feature: "Ocultar Cables",
-    pro: "Cableado de alimentación y HDMI 100% oculto en muro con materiales retardantes de fuego.",
+    pro: "Ruteo y ocultamiento estético de cables de alimentación y HDMI con materiales retardantes de fuego.",
     standard: "Cables colgando, canaletas visibles y despegadas, o cables inseguros dentro del muro."
   },
   {
