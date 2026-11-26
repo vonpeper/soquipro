@@ -58,10 +58,11 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/mounted_tv.png",
+        url: "https://soquipro.com/og-logo.png",
         width: 1200,
         height: 630,
-        alt: "Instalación Profesional de Soportes para TV SoquiPro",
+        type: "image/png",
+        alt: "Logo Oficial SoquiPro - Venta e Instalación de Soportes para TV",
       },
     ],
   },
@@ -70,7 +71,7 @@ export const metadata: Metadata = {
     title: "SoquiPro | Venta e Instalación de Soportes para TV",
     description:
       "Soportes para TV de uso rudo e instalación garantizada en tablaroca y concreto con cableado oculto. #NoHayMargenDeError",
-    images: ["/mounted_tv.png"],
+    images: ["https://soquipro.com/og-logo.png"],
   },
   robots: {
     index: true,
@@ -99,8 +100,8 @@ export default function RootLayout({
         "@id": "https://soquipro.com/#business",
         name: "SoquiPro",
         url: "https://soquipro.com",
-        logo: "https://soquipro.com/logo-large.png",
-        image: "https://soquipro.com/mounted_tv.png",
+        logo: "https://soquipro.com/og-logo.png",
+        image: "https://soquipro.com/og-logo.png",
         description:
           "Especialistas en venta e instalación técnica de soportes para pantallas de televisión, cableado oculto en muros de tablaroca y concreto, y diseño de audio ambiental residencial.",
         priceRange: "$$",
