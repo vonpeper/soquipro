@@ -62,11 +62,20 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://soquipro.com/og-logo.png",
+        url: "https://soquipro.com/og-logo.jpg",
+        secureUrl: "https://soquipro.com/og-logo.jpg",
         width: 1200,
         height: 630,
-        type: "image/png",
+        type: "image/jpeg",
         alt: "Logo Oficial SoquiPro - Instalación de Pantallas y Audio Residencial en Metepec",
+      },
+      {
+        url: "https://soquipro.com/og-logo-square.jpg",
+        secureUrl: "https://soquipro.com/og-logo-square.jpg",
+        width: 600,
+        height: 600,
+        type: "image/jpeg",
+        alt: "Logo Oficial SoquiPro",
       },
     ],
   },
@@ -75,7 +84,7 @@ export const metadata: Metadata = {
     title: "SoquiPro | Instalación de Pantallas y Audio Residencial en Metepec",
     description:
       "Soportes para TV de uso rudo e instalación garantizada en tablaroca y concreto en Metepec y Toluca. #NoHayMargenDeError",
-    images: ["https://soquipro.com/og-logo.png"],
+    images: ["https://soquipro.com/og-logo.jpg"],
   },
   robots: {
     index: true,
@@ -104,8 +113,8 @@ export default function RootLayout({
         "@id": "https://soquipro.com/#business",
         name: "SoquiPro",
         url: "https://soquipro.com",
-        logo: "https://soquipro.com/og-logo.png",
-        image: "https://soquipro.com/og-logo.png",
+        logo: "https://soquipro.com/og-logo.jpg",
+        image: "https://soquipro.com/og-logo.jpg",
         description:
           "Especialistas en venta e instalación profesional de soportes para pantallas de televisión en muros de tablaroca y concreto, y diseño de audio ambiental y residencial en Metepec, Toluca y Estado de México.",
         priceRange: "$$",
@@ -197,6 +206,18 @@ export default function RootLayout({
   return (
     <html lang="es">
       <head>
+        {/* WhatsApp & Social Media Preview Tags */}
+        <meta property="og:title" content="SoquiPro | Instalación de Pantallas y Audio Residencial en Metepec" />
+        <meta property="og:description" content="Instalación profesional de pantallas y audio residencial en Metepec y Toluca. Soportes de uso rudo certificados." />
+        <meta property="og:image" content="https://soquipro.com/og-logo.jpg" />
+        <meta property="og:image:secure_url" content="https://soquipro.com/og-logo.jpg" />
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Logo Oficial SoquiPro" />
+        <link rel="image_src" href="https://soquipro.com/og-logo.jpg" />
+        <meta itemProp="image" content="https://soquipro.com/og-logo.jpg" />
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
