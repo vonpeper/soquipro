@@ -1,0 +1,47 @@
+[Unit]
+Description=soquipro — soquipro.com (Next.js 16 standalone)
+After=network-online.target traefik.service
+Wants=network-online.target
+
+[Container]
+ContainerName=soquipro
+Image=localhost/soquipro:latest
+Pull=never
+Network=prosuite.network
+
+HealthCmd=wget -q --spider http://127.0.0.1:3000/ || exit 1
+HealthInterval=30s
+HealthTimeout=5s
+HealthStartPeriod=20s
+HealthRetries=3
+
+PodmanArgs=--memory=384m --memory-swap=384m --cpus=0.5
+
+ReadOnly=true
+Tmpfs=/tmp
+Tmpfs=/app/.next/cache:rw,size=128m,mode=1777
+NoNewPrivileges=true
+DropCapability=ALL
+
+Label=traefik.enable=true
+Label=traefik.docker.network=prosuite
+Label=traefik.http.services.soquipro.loadbalancer.server.port=3000
+Label=traefik.http.routers.soquipro-apex.rule=Host(`soquipro.com`)
+Label=traefik.http.routers.soquipro-apex.entrypoints=websecure
+Label=traefik.http.routers.soquipro-apex.service=soquipro
+Label=traefik.http.routers.soquipro-apex.tls.certresolver=letsencrypt-dns
+Label=traefik.http.routers.soquipro-www.rule=Host(`www.soquipro.com`)
+Label=traefik.http.routers.soquipro-www.entrypoints=websecure
+Label=traefik.http.routers.soquipro-www.service=soquipro
+Label=traefik.http.routers.soquipro-www.tls.certresolver=letsencrypt-dns
+Label=org.prosuite.stack=soquipro
+Label=traefik.http.middlewares.soquipro-compress.compress=true
+Label=traefik.http.routers.soquipro-apex.middlewares=soquipro-compress
+Label=traefik.http.routers.soquipro-www.middlewares=soquipro-compress
+
+[Service]
+Restart=always
+TimeoutStartSec=300
+
+[Install]
+WantedBy=multi-user.target default.target
